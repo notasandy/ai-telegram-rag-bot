@@ -1,0 +1,27 @@
+[project]
+name = "ai-telegram-rag-bot"
+version = "0.1.0"
+description = "AI Telegram bot that answers from your own knowledge base (RAG) with source citations."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "aiogram>=3.13",
+    "openai>=1.40",
+    "qdrant-client>=1.11",
+    "sentence-transformers>=3.0",
+    "pydantic-settings>=2.4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
